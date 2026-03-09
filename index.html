@@ -1,71 +1,36 @@
 <!DOCTYPE html>
 <html>
 <head>
-
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Game Booster Pro</title>
-
+<title>Game Booster PRO</title>
 <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
-<div id="home" class="screen active">
-
-<h1>Game Booster</h1>
-<p>Customize Your Boost</p>
+<h1>🎮 Game Booster PRO</h1>
 
 <div class="card">
 
-<label>Resolution</label>
-<input type="range" id="resolution" min="1" max="100">
+<button onclick="boost()">🚀 One Tap Boost</button>
 
-<label>FPS</label>
-<input type="range" id="fps" min="30" max="120">
+<div class="stats">
+<p>FPS : <span id="fps">60</span></p>
+<p>RAM : <span id="ram">4GB</span></p>
+<p>CPU Temp : <span id="cpu">45°C</span></p>
+</div>
 
-<label>Graphics</label>
-<input type="range" id="graphics" min="1" max="100">
+<button onclick="detectGame()">🎮 Detect Game</button>
+<button onclick="cleanRam()">🧹 Clean RAM</button>
+<button onclick="coolCpu()">🌡 Cool CPU</button>
 
 </div>
 
-<button onclick="openGames()">Apply</button>
+<div id="status"></div>
 
-</div>
+<script src="app.js"></script>
 
-
-<div id="games" class="screen">
-
-<h2>Choose Your Game</h2>
-
-<div class="game" onclick="selectGame('PUBG')">PUBG</div>
-<div class="game" onclick="selectGame('Free Fire')">Free Fire</div>
-<div class="game" onclick="selectGame('Call Of Duty')">Call Of Duty</div>
-<div class="game" onclick="selectGame('Mobile Legends')">Mobile Legends</div>
-
-</div>
-
-
-<div id="boost" class="screen">
-
-<h2 id="gameTitle"></h2>
-
-<div class="stat">Ping <span id="ping"></span></div>
-<div class="stat">FPS <span id="fpsValue"></span></div>
-<div class="stat">Battery <span id="battery"></span></div>
-<div class="stat">Temp <span id="temp"></span></div>
-
-<button onclick="startBoost()">BOOST</button>
-
-</div>
-
-
-<div id="loading" class="screen">
-
-<h1>Boosting...</h1>
-
-<img src="images/rocket.png" class="rocket">
-
+</body>
+  </html>
 </div>
 
 
