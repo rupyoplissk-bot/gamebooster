@@ -1,71 +1,39 @@
 body{
-
-background:#0b0c1f;
-color:white;
+background:#050a1a;
 font-family:Arial;
+color:white;
 text-align:center;
-
 }
 
-.screen{
-display:none;
-padding:20px;
-}
-
-.active{
-display:block;
+h1{
+color:#6c7cff;
 }
 
 .card{
-
-background:#1b1d38;
-padding:20px;
+background:#111833;
+padding:30px;
 border-radius:15px;
-
-}
-
-.game{
-
-background:#20224a;
-margin:10px;
-padding:15px;
-border-radius:10px;
-cursor:pointer;
-
-}
-
-.stat{
-
-background:#20224a;
-margin:10px;
-padding:10px;
-border-radius:10px;
-display:flex;
-justify-content:space-between;
-
+width:300px;
+margin:auto;
 }
 
 button{
-
-background:#7a5cff;
+background:linear-gradient(45deg,#6c7cff,#a855f7);
 border:none;
-padding:15px 30px;
-border-radius:30px;
+padding:12px;
+margin:8px;
 color:white;
-font-size:16px;
-
+border-radius:10px;
+cursor:pointer;
 }
 
-.rocket{
-
-width:150px;
-animation:fly 2s infinite;
-
+button:hover{
+transform:scale(1.1);
 }
 
-@keyframes fly{
-
-0%{transform:translateY(0)}
+.stats{
+margin-top:15px;
+}0%{transform:translateY(0)}
 50%{transform:translateY(-20px)}
 100%{transform:translateY(0)}
 
